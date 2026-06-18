@@ -1,0 +1,134 @@
+.form-page-body {
+    background-color: #f0f2eb; /* Fundo suave em tom esverdeado claro */
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    margin: 0;
+    padding: 20px;
+    font-family: 'Times New Roman', Times, serif;
+}
+
+.form-isolated-container {
+    width: 100%;
+    display: flex;
+    justify-content: center;
+}
+
+.form-card {
+    background-color: #ffffff;
+    border: 1px solid #dcded9;
+    border-radius: 20px;
+    padding: 30px;
+    max-width: 450px;
+    width: 100%;
+    box-shadow: 0 8px 24px rgba(0, 0, 0, 0.08);
+}
+
+.form-card h2 {
+    font-size: 24px;
+    font-weight: normal;
+    margin-bottom: 8px;
+    color: #333;
+    text-align: center;
+}
+
+.form-subtitle {
+    font-size: 13px;
+    color: #666;
+    text-align: center;
+    margin-bottom: 25px;
+}
+
+.form-group {
+    display: flex;
+    flex-direction: column;
+    gap: 6px;
+    margin-bottom: 18px;
+}
+
+.form-group label {
+    font-size: 14px;
+    font-weight: bold;
+    color: #444;
+}
+
+.form-group input, 
+.form-group textarea {
+    width: 100%;
+    padding: 10px 12px;
+    border: 1px solid #b0b5a5;
+    border-radius: 8px;
+    font-size: 14px;
+    outline: none;
+    background-color: #ffffff;
+}
+
+.form-group input:focus, 
+.form-group textarea:focus {
+    border-color: #5c6054;
+    box-shadow: 0 0 0 3px rgba(92, 96, 84, 0.15);
+}
+
+.form-submit-btn {
+    width: 100%;
+    background-color: #a3a696;
+    color: #ffffff;
+    border: 1px solid #777;
+    padding: 12px;
+    border-radius: 25px;
+    font-size: 15px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: background-color 0.2s;
+    margin-top: 10px;
+}
+
+.form-submit-btn:hover {
+    background-color: #8c9080;
+}
+
+.success-message {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 8px;
+    margin-top: 20px;
+    padding: 12px;
+    background-color: #e2edd5;
+    border: 1px solid #b8d499;
+    color: #4b6b28;
+    border-radius: 8px;
+    text-align: center;
+}
+
+.success-icon {
+    font-size: 18px;
+    background-color: #4b6b28;
+    color: white;
+    width: 26px;
+    height: 26px;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.back-to-home {
+    text-align: center;
+    margin-top: 20px;
+}
+
+.back-to-home a {
+    font-size: 13px;
+    color: #5c6054;
+    text-decoration: none;
+}
+
+.back-to-home a:hover {
+    text-decoration: underline;
+}
+
+.hidden {
+    display: none !important;
+}

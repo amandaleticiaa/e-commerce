@@ -1,0 +1,131 @@
+.principais-container {
+    max-width: 1200px;
+    width: 100%;
+    margin: 30px auto;
+    padding: 0 15px;
+}
+
+.vitrine-principais {
+    display: block;
+    margin-bottom: 40px;
+}
+
+.titulo-pagina {
+    margin-bottom: 20px;
+    border-bottom: 2px solid #e0e0e0;
+    padding-bottom: 10px;
+}
+
+.titulo-pagina h2 {
+    font-size: 20px;
+    font-weight: normal;
+    color: #333;
+}
+
+.grid-principais {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 20px;
+    width: 100%;
+}
+
+.card-item {
+    background-color: #e8e8e8;
+    border-radius: 25px;
+    padding: 15px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 12px;
+    cursor: pointer;
+    transition: transform 0.2s ease;
+}
+
+.card-item:hover {
+    transform: translateY(-4px);
+}
+
+.foto-box {
+    background: #ffffff;
+    width: 80px;
+    height: 100px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 6px;
+}
+
+.foto-produto {
+    max-width: 100%;
+    max-height: 100%;
+    object-fit: contain;
+}
+
+.info-produto {
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 8px;
+}
+
+.preco-produto {
+    font-size: 16px;
+    font-weight: bold;
+    color: #333333;
+}
+
+.botoes-carrinho {
+    display: flex;
+    gap: 8px;
+    width: 100%;
+    justify-content: center;
+}
+
+.btn-menos, .btn-mais {
+    flex: 1;
+    max-width: 40px;
+    height: 30px;
+    border: 1px solid #777;
+    background-color: #ffffff;
+    color: #000000;
+    font-size: 16px;
+    font-weight: bold;
+    border-radius: 6px;
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    transition: background-color 0.1s;
+}
+
+.btn-menos:active, .btn-mais:active {
+    background-color: #dcded9;
+}
+
+@media (max-width: 768px) {
+    .grid-principais {
+        grid-template-columns: repeat(2, 1fr);
+        gap: 15px;
+    }
+}
+
+@media (max-width: 320px) {
+    .grid-principais {
+        grid-template-columns: 1fr;
+        gap: 12px;
+    }
+    
+    .principais-container {
+        padding: 0 10px; 
+    }
+
+    .card-item {
+        padding: 12px;
+    }
+
+    .btn-menos, .btn-mais {
+        height: 35px;
+        font-size: 18px;
+    }
+}
